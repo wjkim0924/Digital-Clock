@@ -2,6 +2,23 @@
 
 ESP8266 디지털 시계 제작 프로젝트
 
+## 📄 디지털 시계 제작 보고서 (MS Word)
+
+### [⬇️ 보고서 바로 다운로드 (.docx)](https://github.com/wjkim0924/Digital-Clock/raw/refs/heads/main/202108043_%EA%B9%80%EC%9B%90%EC%A4%80_%EB%94%94%EC%A7%80%ED%84%B8%EC%8B%9C%EA%B3%84_%EC%A0%9C%EC%9E%91%EB%B3%B4%EA%B3%A0%EC%84%9C.docx)
+
+[파일 상세 페이지에서 확인하기](202108043_%EA%B9%80%EC%9B%90%EC%A4%80_%EB%94%94%EC%A7%80%ED%84%B8%EC%8B%9C%EA%B3%84_%EC%A0%9C%EC%9E%91%EB%B3%B4%EA%B3%A0%EC%84%9C.docx)
+
+## 과제 제출 자료
+
+| 제출물 | 바로가기 |
+|---|---|
+| MS Word 보고서 | [다운로드 (.docx)](https://github.com/wjkim0924/Digital-Clock/raw/refs/heads/main/202108043_%EA%B9%80%EC%9B%90%EC%A4%80_%EB%94%94%EC%A7%80%ED%84%B8%EC%8B%9C%EA%B3%84_%EC%A0%9C%EC%9E%91%EB%B3%B4%EA%B3%A0%EC%84%9C.docx) |
+| ESP8266 제어 소스 | [DigitalClock.ino](DigitalClock/DigitalClock.ino) |
+| 웹 대시보드 소스 | [index.html](dashboard/index.html) |
+| 기능 설명 동영상 | [유튜브 영상 보기](https://youtube.com/shorts/zomoEf6NQH4) |
+
+---
+
 ## 주요 기능
 - NTP를 이용한 한국 표준시간(UTC+9) 표시
 - LCD 16×2 화면에 현재 시간, 온도, 습도 표시
